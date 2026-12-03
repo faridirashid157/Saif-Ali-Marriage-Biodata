@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Saif Biodata</string>
+    <string name="bismillah_greeting">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</string>
+    <string name="hero_name_upper">MOHAMMAD SAIF ALI</string>
+    <string name="profile_full_name">Mohammad Saif Ali</string>
+    <string name="hero_subtitle">Marriage Biodata</string>
+    <string name="hero_tagline">\"A Journey Towards a Beautiful Togetherness\"</string>
+    <string name="marital_badge">NEVER MARRIED</string>
+    <string name="action_explore_profile">Explore Profile</string>
+    <string name="action_contact_now">Contact Now</string>
+
+    <string name="photo_placeholder_title">Groom Photograph</string>
+    <string name="photo_placeholder_hint">Tap to add portrait</string>
+    <string name="action_upload_photo">Add Photo</string>
+    <string name="action_change_photo">Change Photo</string>
+    <string name="action_remove_photo">Remove</string>
+    <string name="cd_groom_photo">Portrait photograph of Mohammad Saif Ali</string>
+    <string name="cd_photo_placeholder">Groom photograph placeholder</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+    <string name="nav_personal">Personal</string>
+    <string name="nav_education">Education</string>
+    <string name="nav_family">Family</string>
+    <string name="nav_address">Address</string>
+    <string name="nav_contact">Contact</string>
+
+    <string name="section_about_eyebrow">INTRODUCTION</string>
+    <string name="section_about_title">A Little About Me</string>
+    <string name="about_bio_text">Mohammad Saif Ali is a well-mannered, family-oriented and responsible person belonging to a respectable Muslim family. He has completed his 12th education and is engaged in the footwear business. He values family traditions, mutual respect and understanding, and wishes to find a suitable life partner to build a happy and peaceful married life.</string>
+    <string name="action_download_pdf">Download Biodata PDF</string>
+    <string name="action_save_pdf">Save PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_share_profile">Share Profile</string>
+
+    <string name="section_personal_eyebrow">PROFILE DETAILS</string>
+    <string name="section_personal_title">Personal Information</string>
+    <string name="label_dob">Date of Birth</string>
+    <string name="value_dob">1998</string>
+    <string name="label_age">Age</string>
+    <string name="value_age">28 Years</string>
+    <string name="label_height">Height</string>
+    <string name="value_height">5 Feet 6 Inches</string>
+    <string name="label_religion">Religion</string>
+    <string name="value_religion">Islam</string>
+    <string name="label_marital_status">Marital Status</string>
+    <string name="value_marital_status">Never Married</string>
+    <string name="label_mother_tongue">Mother Tongue</string>
+    <string name="value_mother_tongue">Urdu</string>
+
+    <string name="section_education_eyebrow">QUALIFICATION &amp; WORK</string>
+    <string name="section_education_title">Education &amp; Profession</string>
+    <string name="card_education_heading">Education</string>
+    <string name="label_qualification">Qualification</string>
+    <string name="value_qualification">12th Pass</string>
+    <string name="card_profession_heading">Profession</string>
+    <string name="label_occupation">Occupation</string>
+    <string name="value_occupation">Footwear Business</string>
+    <string name="label_monthly_income">Monthly Income</string>
+    <string name="value_monthly_income">Not Disclosed</string>
+
+    <string name="section_family_eyebrow">FAMILY BACKGROUND</string>
+    <string name="section_family_title">My Family</string>
+    <string name="label_father_name">Father\'s Name</string>
+    <string name="value_father_name">Md. Firdous</string>
+    <string name="label_brothers">Brothers</string>
+    <string name="value_brothers">3</string>
+    <string name="label_sisters">Sisters</string>
+    <string name="value_sisters">1</string>
+    <string name="label_family_background">Family Background</string>
+    <string name="value_family_background">Respectable Family</string>
+
+    <string name="section_address_eyebrow">RESIDENCE</string>
+    <string name="section_address_title">Residential Address</string>
+    <string name="address_line_1">Behind C.E. Academy School,</string>
+    <string name="address_line_2">Mozzamchak, Habibpur,</string>
+    <string name="address_line_3">Bhagalpur, Bihar, India.</string>
+    <string name="action_copy_address">Copy Address</string>
+
+    <string name="section_contact_eyebrow">GET IN TOUCH</string>
+    <string name="section_contact_title">Let\'s Connect</string>
+    <string name="label_mobile_number">Mobile Number</string>
+    <string name="value_mobile_number">7050192838</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_call_now">Call Now</string>
+
+    <string name="footer_closing">Seeking a suitable life partner from a respectable family.</string>
+    <string name="footer_subtext">Mohammad Saif Ali | Marriage Biodata</string>
+    <string name="cd_back_to_top">Scroll back to top</string>
+
+    <string name="msg_photo_updated">Portrait photo updated</string>
+    <string name="msg_photo_removed">Portrait photo removed</string>
+    <string name="msg_photo_error">Unable to load selected photo</string>
+    <string name="msg_pdf_saved">Biodata PDF saved successfully</string>
+    <string name="msg_pdf_error">Could not generate PDF</string>
+    <string name="msg_address_copied">Address copied to clipboard</string>
+    <string name="msg_no_whatsapp">Could not open WhatsApp or browser</string>
+    <string name="msg_no_dialer">No phone dialer available</string>
+    <string name="msg_no_share_app">No app available to share</string>
+</resources>

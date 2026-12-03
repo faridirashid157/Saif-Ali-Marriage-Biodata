@@ -1,0 +1,6 @@
+{
+  "name": "Saif Biodata",
+  "description": "Animated marriage biodata profile app for Mohammad Saif Ali with photo upload, PDF download, share, and direct contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
